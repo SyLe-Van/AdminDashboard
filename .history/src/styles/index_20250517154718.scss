@@ -1,0 +1,11 @@
+@use "vars";
+@use "fonts";
+@use "global";
+@use "elements";
+@use "typo";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@import "../fonts/icomoon/style.css";
